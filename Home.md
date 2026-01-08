@@ -1,1 +1,2 @@
-Welcome to the TechnicalWriting wiki!
+Welcome to the Spotify User Guide!
+

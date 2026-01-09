@@ -5,8 +5,10 @@ To play music, podcasts, and more on Spotify, all you need is the app, or go to 
 ## Overview of how to play music on different platforms
 |   desktop  |   mobile and tablet  |
 ---| ---  
-|!()   |   |
-## If you don’t know what you want to play or want to find something new?
+|![play-desktop](https://github.com/user-attachments/assets/521d49a8-ebb7-4fb7-9e30-f170585ee2fb)| ![play-desktop](https://github.com/user-attachments/assets/521d49a8-ebb7-4fb7-9e30-f170585ee2fb)  |
+## 
+
+If you don’t know what you want to play or want to find something new?
 Find playlists Made for you.
 Find playlists based on your music taste and the listening habits of others with similar taste in Home .
 Find playlists Made for everyone.

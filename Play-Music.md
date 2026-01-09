@@ -1,11 +1,11 @@
-Prerequisites
+> Prerequisites
 
 To play music, podcasts, and more on Spotify, all you need is the app, or go to the web player, and an active Spotify account.
 
 ## Overview of how to play music on different platforms
 |   desktop  |   mobile and tablet  |
 ---| ---  
-|![play-desktop](https://github.com/user-attachments/assets/521d49a8-ebb7-4fb7-9e30-f170585ee2fb)| ![play-desktop](https://github.com/user-attachments/assets/521d49a8-ebb7-4fb7-9e30-f170585ee2fb)  |
+|![play-desktop](https://github.com/user-attachments/assets/521d49a8-ebb7-4fb7-9e30-f170585ee2fb)| ![play-mobile](https://github.com/user-attachments/assets/521d49a8-ebb7-4fb7-9e30-f170585ee2fb)  |
 ## 
 
 If you don’t know what you want to play or want to find something new?
